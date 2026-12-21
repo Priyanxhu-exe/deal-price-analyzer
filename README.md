@@ -71,7 +71,7 @@ so the dashboard can be tested immediately after cloning.
 ## Requirements
 
 ```bash
-pip install streamlit pandas openpyxl plotly
+pip install streamlit pandas openpyxl plotly numpy matplotlib
 ```
 
 ## Usage
